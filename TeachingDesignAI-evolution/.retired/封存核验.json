@@ -1,0 +1,31 @@
+{
+  "Archive": "D:\\Desktop\\TeachingDesignAI-evolution\\.retired\\2026-10-05-清空前快照.zip",
+  "ArchiveSHA256": "A9DD92673F734F39584989670A04EC1E9C0EA227F0549BE23758F82F2169D72B",
+  "VerifiedFiles": 142,
+  "RecordedDirectories": 24,
+  "RecordedLinks": [
+    {
+      "Path": "outputs/01a0e5fe-bfec-7213-8180-46eb0b915967/node_modules",
+      "LinkType": "Junction",
+      "Target": "C:\\Users\\Lenovo\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\node_modules"
+    }
+  ],
+  "OriginalTopLevel": [
+    ".agents",
+    ".codex",
+    "重构资料",
+    "cases",
+    "outputs",
+    "project-map",
+    "教学设计优化导航.md",
+    "经验索引.md",
+    "AGENTS.md",
+    "ARCHIVE-INDEX.md",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "Cleared": true,
+  "RemainingRootItems": [
+    ".retired"
+  ]
+}
