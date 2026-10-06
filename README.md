@@ -13,4 +13,6 @@
 
 运行约定见 [工作区规则](AGENTS.md)；板块选择与协作方式见 [教学设计入口](.agents/skills/high-school-chemistry-design-workshop/SKILL.md)。版本优先用 Git 保留，结束归档由你触发。四个板块的具体教学方法继续共议，不把架构落实等同于教学能力已经验证。
 
+前期分析板块的详细运行文件集中在[前期分析运行包](前期分析运行包/README.md)，包括运行入口、通用规则和认知流程。
+
 规则研制与事后复盘在同级 [TeachingDesignAI-evolution](../TeachingDesignAI-evolution/README.md) 中进行。运行规则只维护在本区；演化区保存讨论依据和已归档任务，不自动向下一次备课提供历史经验。两区不做后台同步。
