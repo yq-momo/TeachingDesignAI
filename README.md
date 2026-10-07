@@ -15,4 +15,4 @@
 
 前期分析板块的详细运行文件集中在[前期分析运行包](前期分析运行包/README.md)，包括运行入口、通用规则和认知流程。
 
-规则研制与事后复盘在同级 [TeachingDesignAI-evolution](../TeachingDesignAI-evolution/README.md) 中进行。运行规则只维护在本区；演化区保存讨论依据和已归档任务，不自动向下一次备课提供历史经验。两区不做后台同步。
+规则研制与事后复盘在仓库内的演化区子目录 [TeachingDesignAI-evolution](TeachingDesignAI-evolution/README.md) 中进行。运行规则只维护在本区；演化区保存讨论依据和已归档任务，不自动向下一次备课提供历史经验。两区不做后台同步。
